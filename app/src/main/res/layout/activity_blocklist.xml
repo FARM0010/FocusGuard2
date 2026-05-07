@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@color/surface" android:padding="12dp">
+
+        <RadioGroup android:id="@+id/rgLockMode"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbBlacklist"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="🚫 บล็อคเฉพาะ"
+                android:textColor="@color/text_primary" android:buttonTint="@color/red_light"/>
+            <RadioButton android:id="@+id/rbWhitelist"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="✅ อนุญาตเฉพาะ"
+                android:textColor="@color/text_primary" android:buttonTint="@color/green_light"/>
+        </RadioGroup>
+
+        <TextView android:id="@+id/tvModeDescription"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="🚫 บล็อคเฉพาะแอปที่ติ๊กเลือก"
+            android:textColor="@color/text_secondary" android:textSize="13sp"
+            android:paddingTop="6dp"/>
+    </LinearLayout>
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/searchView"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/surface"/>
+
+    <TextView android:id="@+id/tvLoading"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="⏳ กำลังโหลด..." android:textColor="@color/text_secondary"
+        android:gravity="center" android:padding="16dp" android:visibility="gone"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvApps"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <Button android:id="@+id/btnSave"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:text="บันทึก" android:backgroundTint="@color/green"
+        android:textSize="16sp" android:textStyle="bold"
+        android:onClick="onSaveClick" android:layout_margin="12dp"/>
+</LinearLayout>

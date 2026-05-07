@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛡️ FocusGuard"
+            android:textColor="@color/text_primary"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingVertical="12dp"/>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="😴 หยุดพัก"
+            android:textColor="@color/text_secondary"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:paddingBottom="12dp"/>
+
+        <!-- Permission Card -->
+        <LinearLayout
+            android:id="@+id/cardPermission"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#3B1111"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvPermText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#FF8A80"
+                android:textSize="13sp"/>
+
+            <Button
+                android:id="@+id/btnGrantPerms"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="ให้สิทธิ์"
+                android:backgroundTint="@color/red"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- POCO/Xiaomi setup button -->
+        <Button
+            android:id="@+id/btnXiaomiSetup"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="⚙️ ตั้งค่าสำหรับ POCO / Xiaomi (สำคัญ!)"
+            android:backgroundTint="#1A237E"
+            android:textSize="13sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Progress Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/surface"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="เป้าหมายวันนี้"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:paddingBottom="10dp"/>
+
+            <ProgressBar
+                android:id="@+id/progressToday"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="14dp"
+                android:max="100"
+                android:progressTint="@color/green_light"
+                android:trackTint="#333"/>
+
+            <TextView
+                android:id="@+id/tvProgressLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"
+                android:paddingTop="6dp"/>
+        </LinearLayout>
+
+        <!-- Quote Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1A1A2E"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💬 แรงบันดาลใจ"
+                android:textColor="#90CAF9"
+                android:textSize="12sp"
+                android:paddingBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/tvQuote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"/>
+        </LinearLayout>
+
+        <!-- Main Buttons -->
+        <Button
+            android:id="@+id/btnMonitor"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🛡️ เปิดการเฝ้าระวัง"
+            android:backgroundTint="@color/green"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnPomodoro"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="⏱️ เริ่ม Pomodoro (50/10)"
+            android:backgroundTint="@color/blue"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnSchedule"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:text="📅 ตารางเวลา"
+                android:backgroundTint="@color/purple"
+                android:layout_marginEnd="6dp"/>
+
+            <Button
+                android:id="@+id/btnStats"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:text="📊 สถิติ"
+                android:backgroundTint="@color/orange"
+                android:layout_marginStart="6dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
